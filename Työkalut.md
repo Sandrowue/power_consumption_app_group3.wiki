@@ -7,7 +7,7 @@ Node.js, Google Chrome, Mozilla FireFox ja Microsoft Edge JavaScript-tulkkeina j
 # API-testaus
 Postman
 
-#SQL-Tietokannat
+# SQL-Tietokannat
 SQL PowerArchitect, dBeaver, PostgreSQL, PGAdmin
 
 # Tekoäly
