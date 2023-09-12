@@ -14,6 +14,7 @@ Command Line Tools Installation Directory | C:\Program Files\PostgreSQL\15
 pgAdmin4 Installation Directory | C:\Program Files\PostgreSQL\15\pgAdmin 4
 Stack Builder Installation Directory | C:\Program Files\PostgreSQL\15
 .net-tietokanta-ajurin hakemisto | C:\Program Files (x86)\PostgreSQL\Npgsql
+JDBC-tietokanta-ajurin hakemisto | C:\Program Files (x86)\PostgreSQL\pgJDBC
 pgAgent-palvelun Windows-käyttäjätunnus | postgres
 PgBouncer-hakemisto | C:\Program Files\PgBouncer
 PgBouncer-portti | 6432
