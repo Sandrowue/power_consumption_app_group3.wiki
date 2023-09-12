@@ -8,4 +8,9 @@ Datahakemisto | C:\Progrm Files\PostreSQL\15\data
 Pääkäyttäjätunnus | postres
 TCP-portti | 5432
 Locale | Finnish - Finland
+Operating System Account | NT AUTHORITY\NetworkService
+Database Service | postgresql-x64-15
+Command Line Tools Installation Directory | C:\Program Files\PostgreSQL\15
+pgAdmin4 Installation Directory | C:\Program Files\PostgreSQL\15\pgAdmin 4
+Stack Builder Installation Directory | C:\Program Files\PostgreSQL\15
 
