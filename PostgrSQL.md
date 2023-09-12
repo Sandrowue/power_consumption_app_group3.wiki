@@ -15,5 +15,6 @@ pgAdmin4 Installation Directory | C:\Program Files\PostgreSQL\15\pgAdmin 4
 Stack Builder Installation Directory | C:\Program Files\PostgreSQL\15
 .net-tietokanta-ajurin hakemisto | C:\Program Files (x86)\PostgreSQL\Npgsql
 pgAgent-palvelun Windows-käyttäjätunnus | postgres
-qgBouncer-hakemisto | C:\Program Files\PgBouncer
+PgBouncer-hakemisto | C:\Program Files\PgBouncer
+PgBouncer-portti | 6432
 
