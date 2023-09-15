@@ -17,7 +17,6 @@ Stack Builder Installation Directory | C:\Program Files\PostgreSQL\15
 JDBC-tietokanta-ajurin hakemisto | C:\Program Files (x86)\PostgreSQL\pgJDBC
 64 bit ODBC -tietokanta-ajurin hakemisto | C:\Program Files\PostgreSQL\psqlODBC
 pgAgent-palvelun Windows-käyttäjätunnus | postgres
-
 PgBouncer-hakemisto | C:\Program Files\PgBouncer
 PgBouncer-portti | 6432
 
