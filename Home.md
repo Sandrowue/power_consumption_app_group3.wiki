@@ -42,3 +42,10 @@ https://pixabay.com/ | Kuvapankki
 
 ## Scheduler microservicen kaavakuva
 ![sheduler drawio](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/9462aea9-4001-4fd9-b89f-ed50a094f0fe)
+
+# Datat valmistelua
+
+Joskus joudutaan muokkaamaan dataa sopivaan muotoon, jotta se voidaan järkevästi tallentaa tietokantaan. Eräs yleisimmistä muodoista on CSV (Comma Separated Values). Ongelmana tässä tiedostomuodossa on eri maissa käytössä olevat desimaalierottimet. Suomessa ja Brasiliassa käytetään desimaalipilkkua, jolloin sarakkeiden välisenä erottimena ei voi käyttää pilkkua `,`, vaan sen tilalla on puolipiste `;`. SQL-kielessä taas käytetään desimaalierottimena pistettä. Tästä syystä joudutaan usen tekemään korvauksia, joiden suorittamiseen Excel tai muu taulukkolaskentasovellus on erinomainen työkalu. Lisäksi saatetaan joutua muokkaamaan päivämäärä- ja kellonaikamuotoja. Suomessa käytetään tuntien, minuuttien ja sekuntien välillä pistettä `.` ja useimmissa muissa maissa kaksoispistettä `:`. Seuraavassa Excel-ohjelmassa tehtyjä muunnoksia:
+
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/0c9f3e77-99e8-4da1-8370-16c8c02d9fcc)
+
