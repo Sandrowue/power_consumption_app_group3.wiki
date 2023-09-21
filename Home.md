@@ -51,3 +51,5 @@ Joskus joudutaan muokkaamaan dataa sopivaan muotoon, jotta se voidaan järkeväs
 
 Kuvien laskentataulukoissa alkuperäinen päivämäärä on ollut muotoa `2023-09-20 10:30:00` Se on jaettu päivämääräksi ja kellonajaksi **Tiedot**-työkaluryhmän **Teksti sarakkeisiin** -toiminnolla välilyönnin kohdalta. Tässä yhteydessä on tärkeää, että luotavien sarakkeiden tietotyypiksi määritellään teksti, ei yleinen. Tämän jälkeen sarakkeet yhdistetään katenointioperaattorilla `&` aikaleimaksi, jossa on `T` päivän ja kellonajan välissä ja `Z` UTC-ajan tunnisteena. Uusi muoto on `2023-09-20T10:30:00Z`. Desimaalipilkku on vaihdettu desimaalipisteeksi `VAIHDA()`-funktion avulla. Muunnosten jälkeen tiedot on kopioitu ja liitetty arvoina toiseen laskentataulukkoon, joka tallenetaan sarkainerotelluksi tekstitiedostoksi.
 
+> ⚠️ : Useimmissa ohjelmointikielissä merkkijonoja voi katenoida `+`-operaattorilla. Excelissä tämä operaattori on varattu pelkästään numeriseen yhteenlaskuun. '&'-operaattorilla yhdistetään merkkijonoja Excelissä, mutta ohjelmointikielissä se on loogisen JA operaation operaattorimerkki.
+
