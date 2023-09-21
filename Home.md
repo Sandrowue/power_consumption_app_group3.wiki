@@ -40,3 +40,5 @@ https://www.figma.com/ | Figma web-luonnosten ja prototyyppien tekemiseen tarkoi
 https://www.pexels.com/fi-fi/ | Kuvapankki
 https://pixabay.com/ | Kuvapankki
 
+## Scheduler microservicen kaavakuva
+![sheduler drawio](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/9462aea9-4001-4fd9-b89f-ed50a094f0fe)
