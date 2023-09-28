@@ -23,6 +23,8 @@ PgBouncer-portti | 6432
 ## Suojausmuutokset
 Windows- palomuuriin luotiin sääntö, joka sallii TCP-liikenteen porttiin 5432. 
 Se tallennettiin nimellä PostreSQL sisään tulevan liikenteen sääntöihin (In-bound rules).
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/7f812931-b7d0-4986-87d4-4afbe10fcf83)
+
 
 Valitse sisään tulevan liikenteen säännöt (Inbound Rules) ja luo uusi sääntö.
 
