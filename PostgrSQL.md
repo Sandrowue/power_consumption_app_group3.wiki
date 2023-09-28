@@ -27,6 +27,8 @@ Se tallennettiin nimellä PostreSQL sisään tulevan liikenteen sääntöihin (I
 
 
 Valitse sisään tulevan liikenteen säännöt (Inbound Rules) ja luo uusi sääntö.
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/34f8bae6-e7a0-4783-aabf-89d96e3a6fec)
+
 
 Sääntö kannattaa tehdä portille, jolloin mikä tahansa sovellus voi käyttää tietokantapalvelimen TCP-porttia.
 
