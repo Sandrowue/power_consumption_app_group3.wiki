@@ -66,6 +66,9 @@ host 	all		all		192.168.196.0/24	scram-sha-256
 Vanhemmissa versioissa saataa olla tarpeen myös määritellä palvelin käyttämään kaikkia verkkokortteja. 
 Tämä tehdään `postgresql.conf` - tiedostoon: 
 
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/1d3e7573-a558-4f3c-ab0a-b6e67705130f)
+
+
 #-------------------------------
 #CONNECTIONS AND AUTHENTIFICATION
 #-------------------------------
