@@ -38,6 +38,8 @@ Määrittele, missä verkoissa yhteys sallitaan:
   saattaa käydä niin, että toimialueverkko (domain) voi muuttua yksityiseksi verkoksi (private) koneen sammuttamisen jälkeen. 
   Tästä syystä kannattaa aina rastittaa jaihtoehdot 1 ja 2.
 
+Anna säännölle kuvaava nimi ja trvittaessa kirjoita kuvaus siitä, mitä varten sääntö on luotu.
+
 
 Paikallisen lähiverkon (192.168.196.x) koneiden liikennöinti sallittiin lisäämällä `pg_hba.conf`-tiedostoon seuraava asetus:
 
@@ -45,6 +47,24 @@ Paikallisen lähiverkon (192.168.196.x) koneiden liikennöinti sallittiin lisä�
 # Allow connections from local network
 host 	all		all		192.168.196.0/24	scram-sha-256	
 ```
+Vanhemmissa versioissa saataa olla tarpeen myös määritellä palvelin käyttämään kaikkia verkkokortteja. 
+Tämä tehdään `postgresql.conf` - tiedostoon: 
+
+#-------------------------------
+#CONNECTIONS AND AUTHENTIFICATION
+#-------------------------------
+
+#-Conection Settings-
+
+listen_addresses = '*'       #what IP address(es) to listen on;
+                                     #comma-separated list of addresses;
+                                     #defaults to 'localhost'; use '*' for all
+                                     # (change requires restart)
+port = 5432                          # (change requires restart)
+max_connections = 100                # (change requires restart)
+#superuser_reserved_connections = 3  # (change requires restart)
+
+
 
 
 
