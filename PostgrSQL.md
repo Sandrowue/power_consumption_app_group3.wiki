@@ -31,6 +31,8 @@ Valitse sisään tulevan liikenteen säännöt (Inbound Rules) ja luo uusi sää
 
 
 Sääntö kannattaa tehdä portille, jolloin mikä tahansa sovellus voi käyttää tietokantapalvelimen TCP-porttia.
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/eae7f9a9-bc10-4191-a80d-962bc498c8c0)
+
 
 Oletusasennuksena tehty palvelin kuuntelee porttia 5432.
 
