@@ -54,6 +54,7 @@ Anna säännölle kuvaava nimi ja tarvittaessa kirjoita kuvaus siitä, mitä var
 
 
 Paikallisen lähiverkon (192.168.196.x) koneiden liikennöinti sallittiin lisäämällä `pg_hba.conf`-tiedostoon seuraava asetus:
+Polku -> Program Files\PostgreSQL\15\data
 
 ```shell
 # Allow connections from local network
