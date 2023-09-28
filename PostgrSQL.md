@@ -37,6 +37,8 @@ Sääntö kannattaa tehdä portille, jolloin mikä tahansa sovellus voi käyttä
 Oletusasennuksena tehty palvelin kuuntelee porttia 5432.
 
 Salli yhteydet.
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/555a8fde-e8e2-441e-939c-e75a06be6cd3)
+
 
 Määrittele, missä verkoissa yhteys sallitaan: 
 - Kun kone on liitetty toimialueeseen
