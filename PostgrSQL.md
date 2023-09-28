@@ -50,7 +50,7 @@ Määrittele, missä verkoissa yhteys sallitaan:
 ![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/463eff9c-fb1a-4e3a-818a-85b275854c12)
 
 
-Anna säännölle kuvaava nimi ja trvittaessa kirjoita kuvaus siitä, mitä varten sääntö on luotu.
+Anna säännölle kuvaava nimi ja tarvittaessa kirjoita kuvaus siitä, mitä varten sääntö on luotu.
 
 
 Paikallisen lähiverkon (192.168.196.x) koneiden liikennöinti sallittiin lisäämällä `pg_hba.conf`-tiedostoon seuraava asetus:
