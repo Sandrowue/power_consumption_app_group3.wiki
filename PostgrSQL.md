@@ -67,29 +67,3 @@ Vanhemmissa versioissa saataa olla tarpeen myös määritellä palvelin käyttä
 Tämä tehdään `postgresql.conf` - tiedostoon: 
 
 ![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/1d3e7573-a558-4f3c-ab0a-b6e67705130f)
-
-
-#-------------------------------
-#CONNECTIONS AND AUTHENTIFICATION
-#-------------------------------
-
-#-Conection Settings-
-
-listen_addresses = '*'       #what IP address(es) to listen on;
-
-                                     #comma-separated list of addresses;
-
-                                     #defaults to 'localhost'; use '*' for all
- 
-                                     # (change requires restart)
-
-port = 5432                          # (change requires restart)
-
-max_connections = 100                # (change requires restart)
-
-#superuser_reserved_connections = 3  # (change requires restart)
-
-
-
-
-
