@@ -43,9 +43,12 @@ Salli yhteydet.
 
 Määrittele, missä verkoissa yhteys sallitaan: 
 - Kun kone on liitetty toimialueeseen
-- Yksityisissä verkoissa, kuten työryhmissä, kotona tai työpaikalla, tai julkisissa verkoissa. Huomaa, että VMWarea käytettäessä
-  saattaa käydä niin, että toimialueverkko (domain) voi muuttua yksityiseksi verkoksi (private) koneen sammuttamisen jälkeen. 
-  Tästä syystä kannattaa aina rastittaa jaihtoehdot 1 ja 2.
+- Yksityisissä verkoissa, kuten työryhmissä, kotona tai työpaikalla
+- julkisissa verkoissa. Huomaa, että VMWarea käytettäessä saattaa käydä niin, että toimialueverkko (domain) voi muuttua yksityiseksi verkoksi                           
+  (private) koneen sammuttamisen jälkeen. Tästä syystä kannattaa aina rastittaa vaihtoehdot Private ja Public.
+
+![kuva](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/463eff9c-fb1a-4e3a-818a-85b275854c12)
+
 
 Anna säännölle kuvaava nimi ja trvittaessa kirjoita kuvaus siitä, mitä varten sääntö on luotu.
 
