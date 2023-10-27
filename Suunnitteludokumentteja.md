@@ -10,7 +10,8 @@ Kyselyn SQL-lause on `SELECT price FROM public.current_prices`.
 
 Kodisivun index.handlebars dynaaminen data tuotetaan alla olevan kaavion mukaisesti
 ja renderöidään `app.js`-tiedostossa seuraavasti:
-![Sähköhinta_sovellus_tuntihinta drawio](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/d45edff0-62f1-44e9-bda7-de3382665910)
+![Sähköhinta_sovellus_kotisivu drawio](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/be9f53d2-23e8-425e-8456-689944742f9b)
+
 
 
 
