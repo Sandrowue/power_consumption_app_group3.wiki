@@ -19,6 +19,7 @@ ja renderöidään `app.js`-tiedostossa seuraavasti:
 Sivulla on taulukko ja pylväskaavio, jossa näkyvät seuraavien tuntien sähkön hinnat.
 
 Tämä sivun data saadaan näkymästä `hourly_page`. Näkymän kaikki rivit luetaan moduulin `getHourlyPageData.js` funktiolla `getHourlyPrice`.
-![Sähköhinta_sovellus_tuntihinta drawio](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/e0d4a7ae-ae66-4268-a07c-599621662254)
+![Sähköhinta_sovellus_tuntihinta drawio](https://github.com/Sandrowue/power_consumption_app_group3/assets/71585959/a095a655-5b98-4bed-a936-7da20cd9f668)
+
 
 
