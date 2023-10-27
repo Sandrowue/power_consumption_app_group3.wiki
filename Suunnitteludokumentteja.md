@@ -14,6 +14,6 @@ ja renderöidään `app.js`-tiedostossa seuraavasti:
 
 
 ## Sähkön hinta tunnettain -sivu
-Tämä sivun data saadaan samasta lähteestä ja lähes samalla funktiolla, kun kotisivun data:
+Sivulla on taulukko ja pylväskaavio, jossa näkyvät seuraavien tuntien sähkön hinnat.
 
-Kyselyn tulosjoukkoon otetaan mukaan aikaleima ja luetaan kaikki rivit ja renderöidään ne html-taulukoksi.
+Tämä sivun data saadaan näkymästä `hourly_page`. Näkymän kaikki rivit luetaan moduulin `getHourlyPageData.js` funktiolla `getHourlyPrice`.
