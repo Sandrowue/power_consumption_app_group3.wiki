@@ -12,3 +12,8 @@ NGINX-web-palvelinta varten luotiin Debian-pohjainen VMWare-virtuaalikone.
 
 ## Web-palvelin
 NGINX-palvelin asennettiin Debianin apt-repositoriosta
+
+* versio 1.22.1-9
+* www-root `/var/www/html`
+* TCP-portit 80 
+
