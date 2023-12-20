@@ -1,0 +1,14 @@
+# Linux-tietokone
+NGINX-web-palvelinta varten luotiin Debian-pohjainen VMWare-virtuaalikone.
+
+* Keskusmuisti 4 GB
+* 2 ydintä
+* 40 GB levytilaa
+* käyttöjärjestelmä Debian 12.0.4 suomalaisin maa-asetuksin
+* Pääkäyttäjän salasan Q2werty
+* Tavallinen käyttäjä mikav, salasana Q2werty
+* nimi www.smarthome.intra
+* kiinteä ip-osoite WMWaren NAT-verkkoon 192.168.196.30/24
+
+## Web-palvelin
+NGINX-palvelin asennettiin Debianin apt-repositoriosta
